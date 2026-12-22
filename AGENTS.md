@@ -1,6 +1,6 @@
 # Agent notes: fly_icarus_writeup
 
-MIT. This git is a note, not a finding tree.
+MITNC-1.0. This git is a note, not a finding tree.
 
 Do not restamp fly_icarus `@2cf5fd6`, fly_p1_sign `@45aa064`, fly_p1_mal `@e16856c` / `@41437dc`, fly_mal_drive `@de95257`, or fly_lh_frac `@01155c3`.
 
